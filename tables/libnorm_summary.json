@@ -1,0 +1,20 @@
+{
+  "measurement": "log1p(count / total_UMI * 10000), total_UMI over all genes, then mean in each grid cell",
+  "prediction": "saved A0 seed 42 and the three seed-42 shuffle models, still on raw log1p",
+  "n_estimable_all_eight": 1796,
+  "n_median_delta_positive": 1245,
+  "n_delta_positive_all_eight": 60,
+  "n_within": 99,
+  "n_mixed": 117,
+  "n_composition": 765,
+  "n_neither": 819,
+  "purity_thresholds": "skipped; per-cell class fractions were not saved",
+  "focus_classes": {
+    "GGH": "区域组成主导型",
+    "TYMP": "当前不可预测型",
+    "IL32": "区域组成主导型",
+    "AKR1C3": "混合型",
+    "VTN": "区域组成主导型",
+    "ITIH1": "区域组成主导型"
+  }
+}
